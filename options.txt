@@ -37,12 +37,12 @@ entityDistanceScaling:1.0
 guiScale:0
 particles:0
 maxFps:260
-graphicsMode:0
+graphicsMode:1
 ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"false"
-resourcePacks:["vanilla","tacz_resources","mod_resources","file/FreshAnimations_v1.11.2_1.20.zip","file/TZP_1.20.1_2.7.zip","file/Doomsday_Decoration_HD.zip","file/TaCZ_GunPacks_Realistic_HD.zip"]
+resourcePacks:["vanilla","tacz_resources","mod_resources","black_icons","file/FreshAnimations_v1.11.2_1.20.zip","file/TZP_1.20.1_2.7.zip","file/TaCZ_GunPacks_HD.zip","file/Kovolska-Gritty-32x-1.20.1.zip","file/Doomsday_Decoration_HD.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -171,7 +171,7 @@ key_keybind.scene2:key.keyboard.keypad.2
 key_keybind.scene3:key.keyboard.keypad.3
 key_keybind.scenereset:key.keyboard.keypad.0
 key_keybind.questlog:key.keyboard.l
-soundCategory_master:0.0
+soundCategory_master:1.0
 soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:1.0
@@ -179,7 +179,7 @@ soundCategory_block:1.0
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0
 soundCategory_player:1.0
-soundCategory_ambient:0.3714788732394366
+soundCategory_ambient:0.5035211267605634
 soundCategory_voice:1.0
 modelPart_cape:true
 modelPart_jacket:true

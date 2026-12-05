@@ -11,7 +11,7 @@
       "title": "The Zone is open",
       "date": "2026-12-05",
       "tag": "Launch",
-      "body": "Welcome to Kovolska, survivor. Press PLAY and the launcher installs everything for you.\n\nStay out of the red zones without a hazmat suit."
+      "body": "Welcome to Kovolska, survivor. Press PLAY and the launcher installs everything for you.\n\nStay out of the green zones without a hazmat suit."
     }
   ],
   "prune": [
@@ -283,12 +283,6 @@
       "size": 1429424
     },
     {
-      "path": "resourcepacks/DoomsdayDecorationInEnglish_v8.zip",
-      "url": "https://edge.forgecdn.net/files/6791/817/DoomsdayDecorationInEnglish_v8.zip",
-      "sha1": "46105c52cef0363bfe1201a66ba32d3a80963342",
-      "size": 14335
-    },
-    {
       "path": "resourcepacks/Doomsday_Decoration_HD.zip",
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/Doomsday_Decoration_HD.zip",
       "sha1": "b76d67e37eec840933709114f43432fd1d62c7d2",
@@ -301,16 +295,10 @@
       "size": 742790
     },
     {
-      "path": "resourcepacks/KI10_Horror_v1.0.zip",
-      "url": "https://edge.forgecdn.net/files/7204/598/KI10_Horror_v1.0.zip",
-      "sha1": "d453b8dcd6350da5ca9b66e9f40f506e85cab411",
-      "size": 366087948
-    },
-    {
-      "path": "resourcepacks/Misa_1.21p.zip",
-      "url": "https://edge.forgecdn.net/files/8021/913/Misa_1.21p.zip",
-      "sha1": "9970446c2e9f8b2fe8c3f75516491b2f58641c2e",
-      "size": 213289856
+      "path": "resourcepacks/Kovolska-Gritty-32x-1.20.1.zip",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/Kovolska-Gritty-32x-1.20.1.zip",
+      "sha1": "0a85a312228730d65a179328eaab576e0db837b7",
+      "size": 3574137
     },
     {
       "path": "resourcepacks/TZP_1.20.1_2.7.zip",
@@ -323,24 +311,6 @@
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/TaCZ_GunPacks_HD.zip",
       "sha1": "ed8d7f489f2e24eb71d540d86fb207f8dede3461",
       "size": 26782436
-    },
-    {
-      "path": "resourcepacks/TaCZ_GunPacks_Realistic_HD.zip",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/TaCZ_GunPacks_Realistic_HD.zip",
-      "sha1": "f62692693df73c3402d2aff0ca2955777acee38a",
-      "size": 72558596
-    },
-    {
-      "path": "resourcepacks/urban_decay_v6.zip",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/urban_decay_v6.zip",
-      "sha1": "4a8fec15d37f0e60e54e70438c2edd3957fde5a8",
-      "size": 237715
-    },
-    {
-      "path": "resourcepacks/§b[末日装饰]-材质重绘.zip",
-      "url": "https://edge.forgecdn.net/files/7011/504/%c2%a7b%5b%e6%9c%ab%e6%97%a5%e8%a3%85%e9%a5%b0%5d-%e6%9d%90%e8%b4%a8%e9%87%8d%e7%bb%98.zip",
-      "sha1": "e7674b3063c938dd05812def00af12ee791c3983",
-      "size": 279664
     },
     {
       "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
@@ -519,7 +489,7 @@
     {
       "path": "config/oculus.properties",
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties",
-      "sha1": "ce462fe6262f9a4db02e66a73d15e88d6df64820",
+      "sha1": "ddb186cbae19bbd8ad60a08993e5beb7c18b9217",
       "size": 297
     },
     {
@@ -855,8 +825,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt",
-      "sha1": "39971769c53fcb2a76d165b6035033878eafa2cf",
-      "size": 6223,
+      "sha1": "85c726f80bb106e7d20683fb4b14351e74bdf335",
+      "size": 6265,
       "overwrite": false
     },
     {
