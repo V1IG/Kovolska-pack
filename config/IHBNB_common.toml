@@ -1,0 +1,23 @@
+
+["IHBNB Config"]
+
+	["IHBNB Config".Bleeding]
+		#The chance a player will start bleeding when hit. (Default value: 33)
+		"Bleed probability" = 33.0
+		#The time in ticks a player will bleed for unless healed. (Default value: 400)
+		"Bleed time" = 400.0
+
+	["IHBNB Config".BrokenLeg]
+		#The minimum amount of fall damage required to break a leg. 1 point of health is half a heart. (Default value: 3)
+		"Minimum fall damage" = 3.0
+		#The amount of time a broken leg lasts in ticks. (Default value: 6000)
+		"Broken leg time" = 6000.0
+		#The amount of damage taken when a player jums with a broken leg. 1 point of health is half a heart. Set to 0 to disable. (Default value: 1)
+		"Damage taken from hops" = 1.0
+
+	["IHBNB Config".Items]
+		#The amount of health points a bandage heals. (Default value: 2)
+		"Bandage heal amount" = 2.0
+		#The amount of heath a splint heals. 1 point of health is half a heart. (Default value: 0)
+		"Splint heal amount" = 0.0
+

@@ -1,0 +1,6 @@
+#Extra mod ids whose blocks can be rotated with the X/Y/Z wands (Doomsday Decoration is detected automatically)
+extraPropMods = ["doomsday_decoration"]
+#Degrees per click
+#Range: 0.5 ~ 90.0
+stepDegrees = 5.0
+

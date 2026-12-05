@@ -1,0 +1,870 @@
+{
+  "packVersion": "1.0.0",
+  "minecraft": "1.20.1",
+  "forge": "47.4.10",
+  "server": {
+    "host": "194.213.3.152",
+    "port": 25585
+  },
+  "news": [
+    {
+      "title": "The Zone is open",
+      "date": "2026-12-05",
+      "tag": "Launch",
+      "body": "Welcome to Kovolska, survivor. Press PLAY and the launcher installs everything for you.\n\nStay out of the red zones without a hazmat suit."
+    }
+  ],
+  "prune": [
+    "mods"
+  ],
+  "files": [
+    {
+      "path": "mods/Better Tags-1.20.1-1.4.jar",
+      "url": "https://edge.forgecdn.net/files/5932/570/Better%20Tags-1.20.1-1.4.jar",
+      "sha1": "6a443c16a679f33d91f1b9a104dc15d1896f77dc",
+      "size": 140977
+    },
+    {
+      "path": "mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
+      "url": "https://edge.forgecdn.net/files/8414/335/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
+      "sha1": "c1a973b55f6f67e9fdeb197195e490ba92146381",
+      "size": 10873769
+    },
+    {
+      "path": "mods/DeltaForce Melee Pack-0.2.0.jar",
+      "url": "https://edge.forgecdn.net/files/8136/153/DeltaForce%20Melee%20Pack-0.2.0.jar",
+      "sha1": "8477f6d8f7c589baa54a7d54d8890da2ae756ac7",
+      "size": 10380850
+    },
+    {
+      "path": "mods/Fibers Gunspack Forge v1.3 (1.18.2-1.20.1).jar",
+      "url": "https://edge.forgecdn.net/files/5707/487/Fibers%20Gunspack%20Forge%20v1.3%20(1.18.2-1.20.1).jar",
+      "sha1": "cb31d3550b78de88be635d723e8be7744b128e43",
+      "size": 4075328
+    },
+    {
+      "path": "mods/IAV-1.1.11-1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/7088/377/IAV-1.1.11-1.20.1.jar",
+      "sha1": "6ef6736f7a0fec392b9e3ee2e2c791b00f4658ca",
+      "size": 49393551
+    },
+    {
+      "path": "mods/Immersive Vehicles-1.20.1-24.0.0.jar",
+      "url": "https://edge.forgecdn.net/files/7926/604/Immersive%20Vehicles-1.20.1-24.0.0.jar",
+      "sha1": "efe6962bf0304eb7ac234daa75551bf8e30ef3b7",
+      "size": 6254897
+    },
+    {
+      "path": "mods/ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+      "url": "https://edge.forgecdn.net/files/6206/989/ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+      "sha1": "b6e403e0e5be1802268be366ad1a7791f07fb793",
+      "size": 12129396
+    },
+    {
+      "path": "mods/SBM 3.0.4.jar",
+      "url": "https://edge.forgecdn.net/files/9083/975/SBM%203.0.4.jar",
+      "sha1": "df89bc35f5d1883d14b2cdf94aeba7d0cc4435af",
+      "size": 136526881
+    },
+    {
+      "path": "mods/Saros-Road-Blocks-Forge-1.20.1-5.16.jar",
+      "url": "https://edge.forgecdn.net/files/9429/41/Saros-Road-Blocks-Forge-1.20.1-5.16.jar",
+      "sha1": "0c0802bcee21b992700dbacbb613e38d775dc355",
+      "size": 1875296
+    },
+    {
+      "path": "mods/Saros-Road-Signs-Forge-1.20.1-4.16.jar",
+      "url": "https://edge.forgecdn.net/files/9884/946/Saros-Road-Signs-Forge-1.20.1-4.16.jar",
+      "sha1": "6ea1a50ca6b1ce919a91c5bb5d8a115d97b7db61",
+      "size": 3181843
+    },
+    {
+      "path": "mods/TCTcore-1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/7377/769/TCTcore-1.20.1.jar",
+      "sha1": "91f5584e7e7ec7710e561d6fbaf3ba097b8badc7",
+      "size": 822737
+    },
+    {
+      "path": "mods/VEB-1.1.11-1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/7088/363/VEB-1.1.11-1.20.1.jar",
+      "sha1": "8aff624cfc720bd3b0f6487f61eeb937a330133b",
+      "size": 66073559
+    },
+    {
+      "path": "mods/WaT-0.4.1.jar",
+      "url": "https://edge.forgecdn.net/files/9473/803/WaT-0.4.1.jar",
+      "sha1": "1bb658aa981efdbfc9fb9e001b39cbffa84186da",
+      "size": 14289428
+    },
+    {
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "url": "https://edge.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar",
+      "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+      "size": 580602
+    },
+    {
+      "path": "mods/brimm-3.0.1.jar",
+      "url": "https://edge.forgecdn.net/files/9073/11/brimm-3.0.1.jar",
+      "sha1": "18c8b0f032b71b9f834e24170182bd90d719e089",
+      "size": 9503462
+    },
+    {
+      "path": "mods/caps_awim_tactical_gear_rework-3.1.2611.26_en-forge-1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/9839/907/caps_awim_tactical_gear_rework-3.1.2611.26_en-forge-1.20.1.jar",
+      "sha1": "a8ccc189a8956b25f3628ee480d06e908c2b8e73",
+      "size": 28374516
+    },
+    {
+      "path": "mods/cloth-config-11.1.136-forge.jar",
+      "url": "https://edge.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar",
+      "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f",
+      "size": 1181413
+    },
+    {
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/6418/456/curios-forge-5.14.1%2b1.20.1.jar",
+      "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+      "size": 398066
+    },
+    {
+      "path": "mods/daffas_arsenal-3.8.0.2.jar",
+      "url": "https://edge.forgecdn.net/files/9381/231/daffas_arsenal-3.8.0.2.jar",
+      "sha1": "2de94a88f05f1b37648829e77d21d174fa3ab84b",
+      "size": 23707601
+    },
+    {
+      "path": "mods/doomsday_decoration-forge-1.20.1-1.2.2.jar",
+      "url": "https://edge.forgecdn.net/files/9603/286/doomsday_decoration-forge-1.20.1-1.2.2.jar",
+      "sha1": "a04c43a7e0b78e6cf732e73f7310e857086dd45c",
+      "size": 6528702
+    },
+    {
+      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31%2bmc1.20.1.jar",
+      "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+      "size": 1320675
+    },
+    {
+      "path": "mods/entity_model_features-3.3.14-1.20.1-forge.jar",
+      "url": "https://edge.forgecdn.net/files/9885/963/entity_model_features-3.3.14-1.20.1-forge.jar",
+      "sha1": "cba9d728f9de7fe630ff1c208373036b574a3da5",
+      "size": 851206
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.8-1.20.1-forge.jar",
+      "url": "https://edge.forgecdn.net/files/9883/828/entity_texture_features-7.2.8-1.20.1-forge.jar",
+      "sha1": "eb22661b5f1c25b6d61270120793aadc92966861",
+      "size": 1010541
+    },
+    {
+      "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "url": "https://edge.forgecdn.net/files/9842/853/geckolib-forge-1.20.1-4.8.6.jar",
+      "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89",
+      "size": 1045192
+    },
+    {
+      "path": "mods/guccivuitton-1.20.1-0.2.2.jar",
+      "url": "https://edge.forgecdn.net/files/6062/98/guccivuitton-1.20.1-0.2.2.jar",
+      "sha1": "59e5ef296ff50bd1f0feaccc1ab7262a65b5429f",
+      "size": 1598544
+    },
+    {
+      "path": "mods/kotlinforforge-4.13.0-all.jar",
+      "url": "https://edge.forgecdn.net/files/9695/363/kotlinforforge-4.13.0-all.jar",
+      "sha1": "f751c96d858698ddf944cdf45badd0065ddf7e8d",
+      "size": 8131545
+    },
+    {
+      "path": "mods/lootforge-1.4.0.jar",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/lootforge-1.4.0.jar",
+      "sha1": "036d1075df24e2a2808531ef6c2e1951c58b1ebf",
+      "size": 70133
+    },
+    {
+      "path": "mods/lradd-1.20.1-0.3.0.jar",
+      "url": "https://edge.forgecdn.net/files/6597/881/lradd-1.20.1-0.3.0.jar",
+      "sha1": "3a3bd40a41cbabe8ae2b124ba6d53f54e42e330e",
+      "size": 42492650
+    },
+    {
+      "path": "mods/lrarmor-1.20.1-0.1.4.4.jar",
+      "url": "https://edge.forgecdn.net/files/7343/690/lrarmor-1.20.1-0.1.4.4.jar",
+      "sha1": "556cad5829b16424c4569bd5033dafd9ae86ec5f",
+      "size": 887220
+    },
+    {
+      "path": "mods/lrtactical-forge-1.20.1-0.4.4.jar",
+      "url": "https://edge.forgecdn.net/files/9522/293/lrtactical-forge-1.20.1-0.4.4.jar",
+      "sha1": "d70294302315d94c71b245f88d3e46b6ecab1c83",
+      "size": 6623446
+    },
+    {
+      "path": "mods/matmos_tct-7.5-forge-1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/7542/87/matmos_tct-7.5-forge-1.20.1.jar",
+      "sha1": "fd9a2c750044fbcaa17f44072c232723d49df512",
+      "size": 29075445
+    },
+    {
+      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "url": "https://edge.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar",
+      "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
+      "size": 2851119
+    },
+    {
+      "path": "mods/plantsmegapackreborn-1.0.0pre2-forge-1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/6280/989/plantsmegapackreborn-1.0.0pre2-forge-1.20.1.jar",
+      "sha1": "973e8f680c559cc9c1d44daf222dfadc5cf95cce",
+      "size": 14221986
+    },
+    {
+      "path": "mods/radzone-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar",
+      "sha1": "d174a0086d96acdd45bdc2ddf332f5676eed51e4",
+      "size": 8996836
+    },
+    {
+      "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "url": "https://edge.forgecdn.net/files/7032/235/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "sha1": "aef2c02392624f0a12475ada809366b12ac9ec52",
+      "size": 206984
+    },
+    {
+      "path": "mods/tacz-forge-1.20.1-1.2.0-hotfix.jar",
+      "url": "https://edge.forgecdn.net/files/9623/132/tacz-forge-1.20.1-1.2.0-hotfix.jar",
+      "sha1": "32af2ec6ca6d30678e29fa8e632c35123a2971ac",
+      "size": 68740249
+    },
+    {
+      "path": "mods/tacz_presence-1.4.jar",
+      "url": "https://edge.forgecdn.net/files/7882/246/tacz_presence-1.4.jar",
+      "sha1": "ac2fdc4c0445e2f1b693de2f77cf0563d7c158f1",
+      "size": 3866215
+    },
+    {
+      "path": "mods/taczlabs-1.20.1-1.1.8.jar",
+      "url": "https://edge.forgecdn.net/files/8021/91/taczlabs-1.20.1-1.1.8.jar",
+      "sha1": "606eeed8e5fc917f9063c1b4d768919451bcb396",
+      "size": 274762
+    },
+    {
+      "path": "mods/taczplus-1.1.1-forge-1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/5465/205/taczplus-1.1.1-forge-1.20.1.jar",
+      "sha1": "50e6d1a261af4f7b7a9eaa31f8b2707bfe227445",
+      "size": 929545
+    },
+    {
+      "path": "mods/takkit-1.3.1-1.20.1.jar",
+      "url": "https://edge.forgecdn.net/files/7013/819/takkit-1.3.1-1.20.1.jar",
+      "sha1": "c18b109e5f8a6343de7eb786afbd4c753a040271",
+      "size": 550601
+    },
+    {
+      "path": "mods/tinyinv-1.20.1-1.1.0.1.jar",
+      "url": "https://edge.forgecdn.net/files/5234/306/tinyinv-1.20.1-1.1.0.1.jar",
+      "sha1": "7cefe6873d7bf1ca501b6e2ca0063a2cb02d2004",
+      "size": 122355
+    },
+    {
+      "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+      "url": "https://edge.forgecdn.net/files/8601/186/voicechat-forge-1.20.1-2.6.22.jar",
+      "sha1": "cc94c3eecc325ea3066ee3cd8bf57142d1b11762",
+      "size": 4923439
+    },
+    {
+      "path": "mods/worldedit-mod-7.2.15.jar",
+      "url": "https://edge.forgecdn.net/files/4586/218/worldedit-mod-7.2.15.jar",
+      "sha1": "9c52765ca56f917ef8cbafc20e9a4f45c346508f",
+      "size": 5825402
+    },
+    {
+      "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "url": "https://edge.forgecdn.net/files/9067/273/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "sha1": "6715c1d3758a3805589d82c41dc581537fe185cd",
+      "size": 1429424
+    },
+    {
+      "path": "resourcepacks/DoomsdayDecorationInEnglish_v8.zip",
+      "url": "https://edge.forgecdn.net/files/6791/817/DoomsdayDecorationInEnglish_v8.zip",
+      "sha1": "46105c52cef0363bfe1201a66ba32d3a80963342",
+      "size": 14335
+    },
+    {
+      "path": "resourcepacks/Doomsday_Decoration_HD.zip",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/Doomsday_Decoration_HD.zip",
+      "sha1": "b76d67e37eec840933709114f43432fd1d62c7d2",
+      "size": 28195617
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.2_1.20.zip",
+      "url": "https://edge.forgecdn.net/files/9394/23/FreshAnimations_v1.11.2_1.20.zip",
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+      "size": 742790
+    },
+    {
+      "path": "resourcepacks/KI10_Horror_v1.0.zip",
+      "url": "https://edge.forgecdn.net/files/7204/598/KI10_Horror_v1.0.zip",
+      "sha1": "d453b8dcd6350da5ca9b66e9f40f506e85cab411",
+      "size": 366087948
+    },
+    {
+      "path": "resourcepacks/Misa_1.21p.zip",
+      "url": "https://edge.forgecdn.net/files/8021/913/Misa_1.21p.zip",
+      "sha1": "9970446c2e9f8b2fe8c3f75516491b2f58641c2e",
+      "size": 213289856
+    },
+    {
+      "path": "resourcepacks/TZP_1.20.1_2.7.zip",
+      "url": "https://edge.forgecdn.net/files/4750/306/TZP_1.20.1_2.7.zip",
+      "sha1": "0f24fbc99e9a6f4d1b9ceb628f9389a901137ec1",
+      "size": 14177090
+    },
+    {
+      "path": "resourcepacks/TaCZ_GunPacks_HD.zip",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/TaCZ_GunPacks_HD.zip",
+      "sha1": "ed8d7f489f2e24eb71d540d86fb207f8dede3461",
+      "size": 26782436
+    },
+    {
+      "path": "resourcepacks/TaCZ_GunPacks_Realistic_HD.zip",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/TaCZ_GunPacks_Realistic_HD.zip",
+      "sha1": "f62692693df73c3402d2aff0ca2955777acee38a",
+      "size": 72558596
+    },
+    {
+      "path": "resourcepacks/urban_decay_v6.zip",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/urban_decay_v6.zip",
+      "sha1": "4a8fec15d37f0e60e54e70438c2edd3957fde5a8",
+      "size": 237715
+    },
+    {
+      "path": "resourcepacks/§b[末日装饰]-材质重绘.zip",
+      "url": "https://edge.forgecdn.net/files/7011/504/%c2%a7b%5b%e6%9c%ab%e6%97%a5%e8%a3%85%e9%a5%b0%5d-%e6%9d%90%e8%b4%a8%e9%87%8d%e7%bb%98.zip",
+      "sha1": "e7674b3063c938dd05812def00af12ee791c3983",
+      "size": 279664
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "url": "https://edge.forgecdn.net/files/7251/787/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "sha1": "ded6c8a98305f8aff90ef781e7585b33b8452cfd",
+      "size": 1791406
+    },
+    {
+      "path": "config/bandagez-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/bandagez-client.toml",
+      "sha1": "844ec37ec4a0656d2c5b471061bb73eb6b06768f",
+      "size": 61
+    },
+    {
+      "path": "config/bettertags-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/bettertags-client.toml",
+      "sha1": "8fa973b4ca9edd8d814f5f0f2aad336759dbf017",
+      "size": 708
+    },
+    {
+      "path": "config/bleedingmod-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/bleedingmod-common.toml",
+      "sha1": "f67cf2f023bee0e2d1287a3b91c41af5e07d459c",
+      "size": 236
+    },
+    {
+      "path": "config/bleedout-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/bleedout-client.toml",
+      "sha1": "805daf8ef769d36498154461c16666c5a4e7b286",
+      "size": 502
+    },
+    {
+      "path": "config/bleedout-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/bleedout-common.toml",
+      "sha1": "158dc0557020e0368a73a805208b6b807c6a5376",
+      "size": 3201
+    },
+    {
+      "path": "config/caps_awim_tactical_gear_rework-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/caps_awim_tactical_gear_rework-common.toml",
+      "sha1": "1339de337e34b46c315f526bb3802e2522f79cfc",
+      "size": 488
+    },
+    {
+      "path": "config/curios-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/curios-client.toml",
+      "sha1": "3034250c05362494c9f366e5cca449dcea88885d",
+      "size": 706
+    },
+    {
+      "path": "config/curios-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/curios-common.toml",
+      "sha1": "71b3af0db517d1651174a40732633899cbabc927",
+      "size": 161
+    },
+    {
+      "path": "config/CustomNpcs.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/CustomNpcs.cfg",
+      "sha1": "f9b3b58ad621b21371e0ecbfdbbbceff7f6cafce",
+      "size": 2928
+    },
+    {
+      "path": "config/doomsday_decoration-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/doomsday_decoration-common.toml",
+      "sha1": "bcf7f715d6961e59b042af1c90b658967a1d15ec",
+      "size": 342
+    },
+    {
+      "path": "config/embeddium-fingerprint.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/embeddium-fingerprint.json",
+      "sha1": "6ced590c42db557d7bbd0baa5696c4620e2b3f44",
+      "size": 427
+    },
+    {
+      "path": "config/embeddium-mixins.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/embeddium-mixins.properties",
+      "sha1": "a729ee50d18cf2204ff9fc33bc21641d55185c88",
+      "size": 269
+    },
+    {
+      "path": "config/embeddium-options.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/embeddium-options.json",
+      "sha1": "62ff8c15fe15647c071d7dac44e3e2fbc31f7bfd",
+      "size": 850
+    },
+    {
+      "path": "config/entity_model_features.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/entity_model_features.json",
+      "sha1": "067ba1f9805b8421b20b708dbafddf3459c717e5",
+      "size": 1293
+    },
+    {
+      "path": "config/entity_texture_features.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/entity_texture_features.json",
+      "sha1": "5fc3d7567c74811f362b997baa24dc25c2163b6e",
+      "size": 1452
+    },
+    {
+      "path": "config/etf_warnings.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/etf_warnings.json",
+      "sha1": "1573fc320a363b30a1a5e4cae1d4596ec177085d",
+      "size": 28
+    },
+    {
+      "path": "config/fml.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/fml.toml",
+      "sha1": "726869383a0dd9368201319b75b902b2e5c8207f",
+      "size": 1148
+    },
+    {
+      "path": "config/forge-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/forge-client.toml",
+      "sha1": "55e80f51f0c9cf66de1f95c4d775b24dc59627a1",
+      "size": 1628
+    },
+    {
+      "path": "config/IHBNB_common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/IHBNB_common.toml",
+      "sha1": "ed41d25894d8b5a790a35dcbecb9f58a920d2b86",
+      "size": 973
+    },
+    {
+      "path": "config/immersiveengineering-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/immersiveengineering-client.toml",
+      "sha1": "7fe9ea870c8b2fdbe509e82b7d7b59ee5f0ae912",
+      "size": 2387
+    },
+    {
+      "path": "config/immersiveengineering-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/immersiveengineering-common.toml",
+      "sha1": "4b228c00c27ca269f0a96600c47200054a1ceebf",
+      "size": 1707
+    },
+    {
+      "path": "config/lootr-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/lootr-client.toml",
+      "sha1": "ff7253d7fc45796726ffaca7ee41af83e2227b8f",
+      "size": 243
+    },
+    {
+      "path": "config/lootr-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/lootr-common.toml",
+      "sha1": "a144704668294638211a10abd435c7205837e36f",
+      "size": 6506
+    },
+    {
+      "path": "config/lrarmor-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/lrarmor-common.toml",
+      "sha1": "b6bdb2c9a839a9f1e47a1929b7649cfbc46b1f98",
+      "size": 128
+    },
+    {
+      "path": "config/lrtactical-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/lrtactical-client.toml",
+      "sha1": "ae44fb232842fa6ea472301b820880943379a2e6",
+      "size": 199
+    },
+    {
+      "path": "config/lrtactical-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/lrtactical-common.toml",
+      "sha1": "24b510867e05d2f4f97fcfb774446058c085a88b",
+      "size": 360
+    },
+    {
+      "path": "config/mtsconfig.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/mtsconfig.json",
+      "sha1": "9e0c391743305cdbceb2176217d9f54ed4210f67",
+      "size": 14953
+    },
+    {
+      "path": "config/mtsconfigclient.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/mtsconfigclient.json",
+      "sha1": "a3b5dfd476c5217da2a79ae9d5f252f3131327f6",
+      "size": 24695
+    },
+    {
+      "path": "config/oculus.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties",
+      "sha1": "ce462fe6262f9a4db02e66a73d15e88d6df64820",
+      "size": 297
+    },
+    {
+      "path": "config/parcool-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/parcool-client.toml",
+      "sha1": "ca34a797ea86593e062931da1eec707db368a2c7",
+      "size": 7486
+    },
+    {
+      "path": "config/peakstamina/client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/peakstamina/client.toml",
+      "sha1": "3afe600db76c54d59a6e04119d2a0cea7d679ddf",
+      "size": 8323
+    },
+    {
+      "path": "config/peakstamina/common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/peakstamina/common.toml",
+      "sha1": "9c202d38341c54ebd0b973afd3de164dc33827ab",
+      "size": 11864
+    },
+    {
+      "path": "config/peakstamina/custom_icons.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/peakstamina/custom_icons.json",
+      "sha1": "187433062bd8380e053d6ef9538bc82f3381f349",
+      "size": 1723
+    },
+    {
+      "path": "config/peakstamina/experimental.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/peakstamina/experimental.toml",
+      "sha1": "7833b39fda471d4178e2637c5cea5f8ae4f90058",
+      "size": 3033
+    },
+    {
+      "path": "config/peakstamina/lists.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/peakstamina/lists.toml",
+      "sha1": "c6632961788a47403b2a0c8b3eb2a26f980a92da",
+      "size": 22594
+    },
+    {
+      "path": "config/prototype_pain-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/prototype_pain-client.toml",
+      "sha1": "8785df527fee300c477d2c6b7fef6b145bcc33bd",
+      "size": 124
+    },
+    {
+      "path": "config/radzone-props.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/radzone-props.toml",
+      "sha1": "9612ff48c915ecbd4d4da76e7c7d1d827b95ac70",
+      "size": 215
+    },
+    {
+      "path": "config/saros_road_blocks_mod-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/saros_road_blocks_mod-common.toml",
+      "sha1": "a84b2c473f3a227ef00d3eb88b16bdae813216c0",
+      "size": 225
+    },
+    {
+      "path": "config/saro´s_road_blocks_mod.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/saro%C2%B4s_road_blocks_mod.json",
+      "sha1": "b0c9f07a039f4c5b6bdb08d7339b172d7c0d942d",
+      "size": 20
+    },
+    {
+      "path": "config/saro´s_road_signs_mod.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/saro%C2%B4s_road_signs_mod.json",
+      "sha1": "e6829bc58137d1c3067db630e89892c21f7a7f26",
+      "size": 134
+    },
+    {
+      "path": "config/simplebedrockmodel-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/simplebedrockmodel-client.toml",
+      "sha1": "a0987d7088d9c93a035867218ae4439322627781",
+      "size": 180
+    },
+    {
+      "path": "config/sophisticatedbackpacks-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sophisticatedbackpacks-common.toml",
+      "sha1": "300cb0348cbb41fb48bab6849802495881fc9b93",
+      "size": 122
+    },
+    {
+      "path": "config/sophisticatedcore-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sophisticatedcore-client.toml",
+      "sha1": "235f9d3d77f6fa349bd2381f78e231103e8a54c6",
+      "size": 478
+    },
+    {
+      "path": "config/sophisticatedcore-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sophisticatedcore-common.toml",
+      "sha1": "a121eb2dbced18dc1bfedd944ffefab2c653675f",
+      "size": 3084
+    },
+    {
+      "path": "config/sound_physics_remastered/occlusion.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/occlusion.properties",
+      "sha1": "63e8843f243c38bc7aa44d99ce4f562991890350",
+      "size": 4831
+    },
+    {
+      "path": "config/sound_physics_remastered/reflectivity.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/reflectivity.properties",
+      "sha1": "95feb43eb67757038518212b08739cb39bb9763e",
+      "size": 4713
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/soundphysics.properties",
+      "sha1": "d28f5f62aebcbe96ce0ad333b8cb8298776d20f8",
+      "size": 5104
+    },
+    {
+      "path": "config/sound_physics_remastered/sound_rates.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties",
+      "sha1": "1faa051f60658581b85c3d04836f41efe93cdb00",
+      "size": 67798
+    },
+    {
+      "path": "config/tactical_gear_armor_weights.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tactical_gear_armor_weights.json",
+      "sha1": "9338b303dbd99f66971a5b73edfedb674dfd4e00",
+      "size": 2992
+    },
+    {
+      "path": "config/tactical_gear_sounds.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tactical_gear_sounds.json",
+      "sha1": "e95fd1b0269f2359b2799805bc56914e8640b593",
+      "size": 93
+    },
+    {
+      "path": "config/tacz-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tacz-client.toml",
+      "sha1": "305cf4c131703b14f5a6adf36e89b1cd354a61d4",
+      "size": 6077
+    },
+    {
+      "path": "config/tacz-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tacz-common.toml",
+      "sha1": "9c69dae49189381fd85c6b25e89786432f1824fd",
+      "size": 3730
+    },
+    {
+      "path": "config/tacz-unidict-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tacz-unidict-common.toml",
+      "sha1": "c884b4e2ed38e57ca31fdfeafb40b5386ddc54e8",
+      "size": 1223
+    },
+    {
+      "path": "config/taczbb-common.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/taczbb-common.toml",
+      "sha1": "04db74bee0c6aa6435f931421507a6e4182fbaa2",
+      "size": 2036
+    },
+    {
+      "path": "config/taczlabs-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/taczlabs-client.toml",
+      "sha1": "e37620b4779d2ae8f73bae20d7c3349ecaef4e4d",
+      "size": 3219
+    },
+    {
+      "path": "config/tacz_presence-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tacz_presence-client.toml",
+      "sha1": "d778ab49faf7dc77695cf0fc35d35cc1e41b9ba3",
+      "size": 6082
+    },
+    {
+      "path": "config/tacz_unidict/ammo_data/tacz_full_example_ammo.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tacz_unidict/ammo_data/tacz_full_example_ammo.json",
+      "sha1": "d704975892fb84b4e22bd444d5d5024fe8f2c1e2",
+      "size": 1083
+    },
+    {
+      "path": "config/tacz_unidict/ammo_data/tacz_required_example_ammo.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tacz_unidict/ammo_data/tacz_required_example_ammo.json",
+      "sha1": "7df835cb0d8e7a2b9b2089f1b940db7e8a1ae5ac",
+      "size": 108
+    },
+    {
+      "path": "config/tacz_unidict/gun_data/tacz_example_gun.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tacz_unidict/gun_data/tacz_example_gun.json",
+      "sha1": "8e01bec9e1f80417ebcf3b4622fee383c2934cd7",
+      "size": 345
+    },
+    {
+      "path": "config/tacz_unidict/modifier_data/tud_example_modifier.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tacz_unidict/modifier_data/tud_example_modifier.json",
+      "sha1": "589595c66f5085f268cc7cec767d220f36ccfe10",
+      "size": 212
+    },
+    {
+      "path": "config/takkit-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/takkit-client.toml",
+      "sha1": "9338f4900a449091aa0f0dc6d82441cffa80e25a",
+      "size": 211
+    },
+    {
+      "path": "config/tinyinv-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/tinyinv-client.toml",
+      "sha1": "0a98dd173bd1c787f5d1aebaf8da9763a6c982bc",
+      "size": 697
+    },
+    {
+      "path": "config/toughasnails/client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/toughasnails/client.toml",
+      "sha1": "17eaab62cd3354dd0d43e833fb9883252bf5152e",
+      "size": 427
+    },
+    {
+      "path": "config/toughasnails/temperature.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/toughasnails/temperature.toml",
+      "sha1": "0f4760b9998f19b3bc64ecceff40f19dd6151245",
+      "size": 2739
+    },
+    {
+      "path": "config/toughasnails/thirst.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/toughasnails/thirst.toml",
+      "sha1": "8fab94884947a60f49360141ad4b540887180e8b",
+      "size": 665
+    },
+    {
+      "path": "config/voicechat/category-volumes.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/voicechat/category-volumes.properties",
+      "sha1": "c9f8fd05a81e609071657f5c4c27d5cd377c5b12",
+      "size": 46
+    },
+    {
+      "path": "config/voicechat/player-volumes.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/voicechat/player-volumes.properties",
+      "sha1": "c77eeb6fb16c2844e9bbcf19667d30c9401212d5",
+      "size": 44
+    },
+    {
+      "path": "config/voicechat/translations.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/voicechat/translations.properties",
+      "sha1": "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3",
+      "size": 1182
+    },
+    {
+      "path": "config/voicechat/voicechat-client.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/voicechat/voicechat-client.properties",
+      "sha1": "1405bbfb0cd7d7669745ebaf8be858a9866cd77b",
+      "size": 5115
+    },
+    {
+      "path": "config/voicechat/voicechat-server.properties",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/voicechat/voicechat-server.properties",
+      "sha1": "dc24708019f3c041853e34560369ce1c7519e15f",
+      "size": 3072
+    },
+    {
+      "path": "config/voicechat-client.toml",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/voicechat-client.toml",
+      "sha1": "6a87c562a167f9b5faf95bf1f446422f887ff96a",
+      "size": 94
+    },
+    {
+      "path": "config/xaero/lib/client.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/xaero/lib/client.cfg",
+      "sha1": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf",
+      "size": 26
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/xaero/lib/common.cfg",
+      "sha1": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b",
+      "size": 236
+    },
+    {
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/xaero/lib/profiles/default.cfg",
+      "sha1": "253bac0f5181c8db8e488832c46a8d40018650cf",
+      "size": 121
+    },
+    {
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/xaero/lib/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75
+    },
+    {
+      "path": "config/xaero/world-map/client.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/xaero/world-map/client.cfg",
+      "sha1": "27b70648a1bccd0561ae94c0a1a978f283893dea",
+      "size": 521
+    },
+    {
+      "path": "config/xaero/world-map/common.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/xaero/world-map/common.cfg",
+      "sha1": "c3c64f24c8d33940264147473e4a1c8ba5c219ff",
+      "size": 141
+    },
+    {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/xaero/world-map/profiles/default.cfg",
+      "sha1": "2f1680b1a14bf8cc756c5911c9b9f90e119a365e",
+      "size": 1619
+    },
+    {
+      "path": "config/xaero/world-map/server_profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/xaero/world-map/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75
+    },
+    {
+      "path": "config/yyzsbackpack/materials/diamond.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/yyzsbackpack/materials/diamond.json",
+      "sha1": "804d80814f82c8666520b453b9b3eca85a7fa1b4",
+      "size": 239
+    },
+    {
+      "path": "config/yyzsbackpack/materials/gold.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/yyzsbackpack/materials/gold.json",
+      "sha1": "bff0043f2886c2d03aea4cb5aad8267bdd5ec2a0",
+      "size": 232
+    },
+    {
+      "path": "config/yyzsbackpack/materials/iron.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/yyzsbackpack/materials/iron.json",
+      "sha1": "5d4b89b2faf0f9cc081882e24215318a10c8b9c8",
+      "size": 232
+    },
+    {
+      "path": "config/yyzsbackpack/materials/netherite.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/yyzsbackpack/materials/netherite.json",
+      "sha1": "597a4b22e0928e8af7d268da71a02f5493b0a357",
+      "size": 243
+    },
+    {
+      "path": "config/yyzsbackpack/yyzsbackpack.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/yyzsbackpack/yyzsbackpack.json",
+      "sha1": "6b946d27d23d25e5aacac70cf00f40e51f7282e0",
+      "size": 1860
+    },
+    {
+      "path": "options.txt",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt",
+      "sha1": "39971769c53fcb2a76d165b6035033878eafa2cf",
+      "size": 6223,
+      "overwrite": false
+    },
+    {
+      "path": "servers.dat",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/servers.dat",
+      "sha1": "2caf2c89a87a501600e2d970b751b5bb75ac4c26",
+      "size": 5530,
+      "overwrite": false
+    }
+  ]
+}
