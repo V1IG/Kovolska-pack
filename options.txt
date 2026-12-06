@@ -171,7 +171,7 @@ key_keybind.scene2:key.keyboard.keypad.2
 key_keybind.scene3:key.keyboard.keypad.3
 key_keybind.scenereset:key.keyboard.keypad.0
 key_keybind.questlog:key.keyboard.l
-soundCategory_master:1.0
+soundCategory_master:0.0
 soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:1.0

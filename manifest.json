@@ -219,8 +219,8 @@
     {
       "path": "mods/radzone-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar",
-      "sha1": "185b382f4a19f4c5ec99c2f82aad21205eaf475d",
-      "size": 9074230
+      "sha1": "dda25bf55fcd877f146b2217b602a92c793d864d",
+      "size": 16097528
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -489,7 +489,7 @@
     {
       "path": "config/oculus.properties",
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties",
-      "sha1": "0b38ad3c198407fba441f4dbbf381a08818bb54d",
+      "sha1": "701dbcc8a080608fd8eb70d36625727c11e52095",
       "size": 297
     },
     {
@@ -603,8 +603,8 @@
     {
       "path": "config/sound_physics_remastered/sound_rates.properties",
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties",
-      "sha1": "1faa051f60658581b85c3d04836f41efe93cdb00",
-      "size": 67798
+      "sha1": "3a2b4fcfb5b5afc58392d226c45491a5b58d82f6",
+      "size": 67857
     },
     {
       "path": "config/tactical_gear_armor_weights.json",
@@ -729,7 +729,7 @@
     {
       "path": "config/voicechat/voicechat-client.properties",
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/voicechat/voicechat-client.properties",
-      "sha1": "1405bbfb0cd7d7669745ebaf8be858a9866cd77b",
+      "sha1": "b5854340edb289df4ce57b218210b52fd773d207",
       "size": 5115
     },
     {
@@ -825,7 +825,7 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt",
-      "sha1": "85c726f80bb106e7d20683fb4b14351e74bdf335",
+      "sha1": "54cc6ef3d4fe4bd3dcf483d9a15edbe8b5c0e32a",
       "size": 6265,
       "overwrite": false
     },
