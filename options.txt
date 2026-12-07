@@ -145,8 +145,6 @@ key_key.taczplus.focus:key.keyboard.v
 key_key.taczplus.deadeye:key.keyboard.z
 key_key.taczplus.lean_right:key.keyboard.e
 key_key.taczplus.lean_left:key.keyboard.q
-key_Open configuration screen:key.keyboard.p
-key_Import Packs (Developers Only):key.keyboard.unknown
 key_key.takkit.togglenvg:key.keyboard.g
 key_key.push_to_talk:key.keyboard.unknown
 key_key.whisper:key.keyboard.unknown
@@ -158,9 +156,6 @@ key_key.voice_chat_settings:key.keyboard.unknown
 key_key.voice_chat_group:key.keyboard.g
 key_key.voice_chat_toggle_recording:key.keyboard.unknown
 key_key.voice_chat_adjust_volumes:key.keyboard.unknown
-key_key.immersiveengineering.magnetEquip:key.keyboard.s
-key_key.immersiveengineering.railgunZoom:key.mouse.middle
-key_key.immersiveengineering.chemthrowerSwitch:key.keyboard.unknown
 key_key.lrtactical.normal_attack.desc:key.mouse.left
 key_key.lrtactical.sp_attack.desc:key.mouse.right
 key_key.tctcore.tc_tcore_key:key.keyboard.h
