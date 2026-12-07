@@ -118,6 +118,8 @@ key_key.hotbar.6:key.keyboard.6
 key_key.hotbar.7:key.keyboard.7
 key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
+key_key.radzone.shift_up:key.keyboard.e
+key_key.radzone.shift_down:key.keyboard.q
 key_key.tacz.unload.desc:key.keyboard.r:ALT
 key_key.tacz.aim.desc:key.mouse.right
 key_key.tacz.crawl.desc:key.keyboard.c
@@ -171,7 +173,7 @@ key_keybind.scene2:key.keyboard.keypad.2
 key_keybind.scene3:key.keyboard.keypad.3
 key_keybind.scenereset:key.keyboard.keypad.0
 key_keybind.questlog:key.keyboard.l
-soundCategory_master:0.0
+soundCategory_master:0.48096026490066224
 soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:1.0
