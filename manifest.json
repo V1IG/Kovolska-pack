@@ -188,9 +188,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=b099c58138",
-      "sha1": "b099c58138babd343f0917109ae99ea7cdd246a2",
-      "size": 17649185
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=306076f3fe",
+      "sha1": "306076f3fef140107981f044530fb7b77cb9d59a",
+      "size": 17732813
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -452,8 +452,8 @@
     },
     {
       "path": "config/oculus.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=b6e06bdb27",
-      "sha1": "b6e06bdb2745cb8f44c1196fe19ea1830e924f54",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=cc1c4bfd82",
+      "sha1": "cc1c4bfd82673fd635fba6e5a8770250e395091c",
       "size": 297
     },
     {
@@ -566,9 +566,9 @@
     },
     {
       "path": "config/sound_physics_remastered/sound_rates.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=6d477e5ae1",
-      "sha1": "6d477e5ae1d694b94429e2a3b8cbcf844f0fc87e",
-      "size": 67945
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=5e562a1349",
+      "sha1": "5e562a1349fe0f3692b4190797728e4bb6d0ab9d",
+      "size": 67971
     },
     {
       "path": "config/tactical_gear_armor_weights.json",
