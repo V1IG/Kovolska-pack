@@ -61,12 +61,6 @@
       "size": 3181843
     },
     {
-      "path": "mods/TCTcore-1.20.1.jar",
-      "url": "https://edge.forgecdn.net/files/7377/769/TCTcore-1.20.1.jar",
-      "sha1": "91f5584e7e7ec7710e561d6fbaf3ba097b8badc7",
-      "size": 822737
-    },
-    {
       "path": "mods/WaT-0.4.1.jar",
       "url": "https://edge.forgecdn.net/files/9473/803/WaT-0.4.1.jar",
       "sha1": "1bb658aa981efdbfc9fb9e001b39cbffa84186da",
@@ -175,12 +169,6 @@
       "size": 6623446
     },
     {
-      "path": "mods/matmos_tct-7.5-forge-1.20.1.jar",
-      "url": "https://edge.forgecdn.net/files/7542/87/matmos_tct-7.5-forge-1.20.1.jar",
-      "sha1": "fd9a2c750044fbcaa17f44072c232723d49df512",
-      "size": 29075445
-    },
-    {
       "path": "mods/oculus-mc1.20.1-1.8.0.jar",
       "url": "https://edge.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar",
       "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
@@ -188,9 +176,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=b3d8811ea8",
-      "sha1": "b3d8811ea8b5a4c5742590f40a1319b681c362a2",
-      "size": 18176411
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=53a4a58a2c",
+      "sha1": "53a4a58a2c6d6a71e28a28bf6995bfbc023f7e5d",
+      "size": 21325347
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -452,8 +440,8 @@
     },
     {
       "path": "config/oculus.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=cc1c4bfd82",
-      "sha1": "cc1c4bfd82673fd635fba6e5a8770250e395091c",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=5d9f41e463",
+      "sha1": "5d9f41e463825f3ffcb2ce7a40343918990381bf",
       "size": 297
     },
     {
@@ -503,6 +491,12 @@
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/radzone-props.toml?v=9612ff48c9",
       "sha1": "9612ff48c915ecbd4d4da76e7c7d1d827b95ac70",
       "size": 215
+    },
+    {
+      "path": "config/radzone_warmth.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/radzone_warmth.json?v=de9b1094a3",
+      "sha1": "de9b1094a3797f4db2fb9f448c759d85503145c0",
+      "size": 156
     },
     {
       "path": "config/saros_road_blocks_mod-common.toml",
@@ -566,9 +560,9 @@
     },
     {
       "path": "config/sound_physics_remastered/sound_rates.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=5e562a1349",
-      "sha1": "5e562a1349fe0f3692b4190797728e4bb6d0ab9d",
-      "size": 67971
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=a2ea49df5f",
+      "sha1": "a2ea49df5f7228263b91491632a3e7ecaff2decd",
+      "size": 68278
     },
     {
       "path": "config/tactical_gear_armor_weights.json",
@@ -788,9 +782,9 @@
     },
     {
       "path": "options.txt",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt?v=32e115b1e2",
-      "sha1": "32e115b1e201032ad423408af10b4b8d5c3f97f7",
-      "size": 6077,
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt?v=f5a37e5595",
+      "sha1": "f5a37e55953f02b43a0b0381859364814811b133",
+      "size": 6016,
       "overwrite": false
     },
     {

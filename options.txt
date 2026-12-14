@@ -158,7 +158,6 @@ key_key.voice_chat_toggle_recording:key.keyboard.unknown
 key_key.voice_chat_adjust_volumes:key.keyboard.unknown
 key_key.lrtactical.normal_attack.desc:key.mouse.left
 key_key.lrtactical.sp_attack.desc:key.mouse.right
-key_key.tctcore.tc_tcore_key:key.keyboard.h
 key_key.curios.open.desc:key.keyboard.g
 key_iris.keybind.reload:key.keyboard.r
 key_iris.keybind.toggleShaders:key.keyboard.k
@@ -168,7 +167,7 @@ key_keybind.scene2:key.keyboard.keypad.2
 key_keybind.scene3:key.keyboard.keypad.3
 key_keybind.scenereset:key.keyboard.keypad.0
 key_keybind.questlog:key.keyboard.l
-soundCategory_master:0.48096026490066224
+soundCategory_master:1.0
 soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:1.0

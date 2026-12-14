@@ -1,0 +1,5 @@
+{
+  "_comment": "Override warmth per item, e.g. \"minecraft:leather_chestplate\": 1.0  (head max 2, chest 4, legs 2, feet 2, total 10)",
+  "items": {
+  }
+}
