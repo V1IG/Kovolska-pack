@@ -145,12 +145,6 @@
       "size": 8131545
     },
     {
-      "path": "mods/lootforge-1.4.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/lootforge-1.4.0.jar?v=036d1075df",
-      "sha1": "036d1075df24e2a2808531ef6c2e1951c58b1ebf",
-      "size": 70133
-    },
-    {
       "path": "mods/lradd-1.20.1-0.3.0.jar",
       "url": "https://edge.forgecdn.net/files/6597/881/lradd-1.20.1-0.3.0.jar",
       "sha1": "3a3bd40a41cbabe8ae2b124ba6d53f54e42e330e",
@@ -176,9 +170,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=c649696a2f",
-      "sha1": "c649696a2f90eb22bb3049406a98646a749a765d",
-      "size": 21386999
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=752c1b3d28",
+      "sha1": "752c1b3d287644386ddc22f3491361caaee60ec4",
+      "size": 21821366
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
