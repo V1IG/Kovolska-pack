@@ -25,12 +25,6 @@
       "size": 140977
     },
     {
-      "path": "mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
-      "url": "https://edge.forgecdn.net/files/8414/335/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
-      "sha1": "c1a973b55f6f67e9fdeb197195e490ba92146381",
-      "size": 10873769
-    },
-    {
       "path": "mods/DeltaForce Melee Pack-0.2.0.jar",
       "url": "https://edge.forgecdn.net/files/8136/153/DeltaForce%20Melee%20Pack-0.2.0.jar",
       "sha1": "8477f6d8f7c589baa54a7d54d8890da2ae756ac7",
@@ -170,9 +164,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=61fca24dc7",
-      "sha1": "61fca24dc7a917d6f76a111df1ff6d84c1065671",
-      "size": 30488976
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=052bcab3d9",
+      "sha1": "052bcab3d9bd889f66b3d4d1206bcfbe7fa48d08",
+      "size": 31164920
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -338,9 +332,9 @@
     },
     {
       "path": "config/embeddium-options.json",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/embeddium-options.json?v=62ff8c15fe",
-      "sha1": "62ff8c15fe15647c071d7dac44e3e2fbc31f7bfd",
-      "size": 850
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/embeddium-options.json?v=727b9d60ed",
+      "sha1": "727b9d60edd04254c8146abbbf725476826e2802",
+      "size": 851
     },
     {
       "path": "config/entity_model_features.json",
@@ -434,8 +428,8 @@
     },
     {
       "path": "config/oculus.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=ddd1ff3cb9",
-      "sha1": "ddd1ff3cb92fdbf657a7bc4945787b057a02e719",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=39c5831590",
+      "sha1": "39c5831590c3708ff0714e191882816360e3b03b",
       "size": 297
     },
     {
@@ -554,9 +548,9 @@
     },
     {
       "path": "config/sound_physics_remastered/sound_rates.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=4e097257d2",
-      "sha1": "4e097257d23623cb8704e540d467477f5e6616d1",
-      "size": 68466
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=c1df792f63",
+      "sha1": "c1df792f639e06779fe29692cfe707f19c389f65",
+      "size": 68751
     },
     {
       "path": "config/tactical_gear_armor_weights.json",
@@ -776,9 +770,9 @@
     },
     {
       "path": "options.txt",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt?v=f5a37e5595",
-      "sha1": "f5a37e55953f02b43a0b0381859364814811b133",
-      "size": 6016,
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt?v=ec3f7bc875",
+      "sha1": "ec3f7bc875e8792cc8fa501402a88f26dffabfc3",
+      "size": 6085,
       "overwrite": false
     },
     {
