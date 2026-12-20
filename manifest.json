@@ -164,9 +164,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=750bca58bb",
-      "sha1": "750bca58bb3951fcb65840b0f54255d0f7c8a709",
-      "size": 31171168
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=8fadfeaf3b",
+      "sha1": "8fadfeaf3bb3b221725998401b3f3a0a9437e3e5",
+      "size": 31171181
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -428,8 +428,8 @@
     },
     {
       "path": "config/oculus.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=39c5831590",
-      "sha1": "39c5831590c3708ff0714e191882816360e3b03b",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=875d18fdaa",
+      "sha1": "875d18fdaa72ef010a3e4c38d31609b7baf0b284",
       "size": 297
     },
     {
