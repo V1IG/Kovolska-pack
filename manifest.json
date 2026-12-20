@@ -170,9 +170,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=c02c3bc298",
-      "sha1": "c02c3bc298078c6487eb214cbbc0f4b9ae672cf5",
-      "size": 30148607
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=dacaa9decc",
+      "sha1": "dacaa9decce9f3ab542f40b3d22d9fad92b04ba1",
+      "size": 30341895
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -272,9 +272,9 @@
     },
     {
       "path": "config/bettertags-client.toml",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/bettertags-client.toml?v=8fa973b4ca",
-      "sha1": "8fa973b4ca9edd8d814f5f0f2aad336759dbf017",
-      "size": 708
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/bettertags-client.toml?v=da01197d7b",
+      "sha1": "da01197d7b41ac968998f34b4703af5ffe951013",
+      "size": 707
     },
     {
       "path": "config/bleedingmod-common.toml",
@@ -434,8 +434,8 @@
     },
     {
       "path": "config/oculus.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=5d9f41e463",
-      "sha1": "5d9f41e463825f3ffcb2ce7a40343918990381bf",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=ddd1ff3cb9",
+      "sha1": "ddd1ff3cb92fdbf657a7bc4945787b057a02e719",
       "size": 297
     },
     {
@@ -554,9 +554,9 @@
     },
     {
       "path": "config/sound_physics_remastered/sound_rates.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=a2ea49df5f",
-      "sha1": "a2ea49df5f7228263b91491632a3e7ecaff2decd",
-      "size": 68278
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=4e097257d2",
+      "sha1": "4e097257d23623cb8704e540d467477f5e6616d1",
+      "size": 68466
     },
     {
       "path": "config/tactical_gear_armor_weights.json",
