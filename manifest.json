@@ -164,9 +164,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=81f06a3b42",
-      "sha1": "81f06a3b427094f053562366689ae79fe318376a",
-      "size": 31653954
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=81e3090389",
+      "sha1": "81e3090389a278262e395e6f13622374946ef190",
+      "size": 31772930
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -428,8 +428,8 @@
     },
     {
       "path": "config/oculus.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=875d18fdaa",
-      "sha1": "875d18fdaa72ef010a3e4c38d31609b7baf0b284",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=6d8d355368",
+      "sha1": "6d8d3553683684593c8de0272fc427c649d79979",
       "size": 297
     },
     {
@@ -548,9 +548,9 @@
     },
     {
       "path": "config/sound_physics_remastered/sound_rates.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=c1df792f63",
-      "sha1": "c1df792f639e06779fe29692cfe707f19c389f65",
-      "size": 68751
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=8ef937d0d2",
+      "sha1": "8ef937d0d2830d79f7a4877e728ffffed5fdb75c",
+      "size": 68943
     },
     {
       "path": "config/tactical_gear_armor_weights.json",
@@ -770,9 +770,9 @@
     },
     {
       "path": "options.txt",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt?v=ec3f7bc875",
-      "sha1": "ec3f7bc875e8792cc8fa501402a88f26dffabfc3",
-      "size": 6085,
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt?v=597d5ed0eb",
+      "sha1": "597d5ed0eb525f8d673b84306169193dd94e02b0",
+      "size": 5892,
       "overwrite": false
     },
     {
