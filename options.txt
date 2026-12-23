@@ -121,6 +121,7 @@ key_key.hotbar.9:key.keyboard.9
 key_key.takkit.togglenvg:key.keyboard.g
 key_key.radzone.shift_up:key.keyboard.e
 key_key.radzone.shift_down:key.keyboard.q
+key_key.radzone.rotate:key.keyboard.r
 key_key.radzone.flashlight:key.mouse.middle
 key_key.tacz.unload.desc:key.keyboard.r:ALT
 key_key.tacz.aim.desc:key.mouse.right
@@ -160,7 +161,7 @@ key_key.voice_chat_settings:key.keyboard.unknown
 key_key.voice_chat_group:key.keyboard.g
 key_key.voice_chat_toggle_recording:key.keyboard.unknown
 key_key.voice_chat_adjust_volumes:key.keyboard.unknown
-key_iris.keybind.reload:key.keyboard.r
+key_iris.keybind.reload:key.keyboard.apostrophe
 key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 soundCategory_master:0.44370860927152317
