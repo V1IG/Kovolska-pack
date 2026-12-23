@@ -164,9 +164,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=81e3090389",
-      "sha1": "81e3090389a278262e395e6f13622374946ef190",
-      "size": 31772930
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=54822bf3a3",
+      "sha1": "54822bf3a3eb60796e5a8565ebd42cdae49910c5",
+      "size": 32213202
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -428,8 +428,8 @@
     },
     {
       "path": "config/oculus.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=6d8d355368",
-      "sha1": "6d8d3553683684593c8de0272fc427c649d79979",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=5fa7426489",
+      "sha1": "5fa7426489eb5827c130673789bae18458872379",
       "size": 297
     },
     {
@@ -473,6 +473,18 @@
       "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/prototype_pain-client.toml?v=8785df527f",
       "sha1": "8785df527fee300c477d2c6b7fef6b145bcc33bd",
       "size": 124
+    },
+    {
+      "path": "config/radzone/clothing_storage.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/radzone/clothing_storage.json?v=cd601af599",
+      "sha1": "cd601af5997109336d98e79f17bc80b0932a9b0e",
+      "size": 150
+    },
+    {
+      "path": "config/radzone/item_sizes.json",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/radzone/item_sizes.json?v=e4569d6fa1",
+      "sha1": "e4569d6fa13cb3df2120f7d252e4e965793e601c",
+      "size": 37
     },
     {
       "path": "config/radzone-props.toml",
@@ -548,9 +560,9 @@
     },
     {
       "path": "config/sound_physics_remastered/sound_rates.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=8ef937d0d2",
-      "sha1": "8ef937d0d2830d79f7a4877e728ffffed5fdb75c",
-      "size": 68943
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/sound_physics_remastered/sound_rates.properties?v=444edc1649",
+      "sha1": "444edc1649305e673edd16339f1d30bd0db2eb8c",
+      "size": 68969
     },
     {
       "path": "config/tactical_gear_armor_weights.json",
