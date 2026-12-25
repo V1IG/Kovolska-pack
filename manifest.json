@@ -164,9 +164,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=a0f19a3941",
-      "sha1": "a0f19a39417cb3719dd147f935b012a7a3a2ef14",
-      "size": 30665600
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=571a683e98",
+      "sha1": "571a683e98ee80c61aab43c68c470d0ac71968fd",
+      "size": 30678386
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -223,22 +223,22 @@
       "size": 1429424
     },
     {
-      "path": "resourcepacks/Doomsday_Decoration_HD.zip",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/Doomsday_Decoration_HD.zip?v=b76d67e37e",
-      "sha1": "b76d67e37eec840933709114f43432fd1d62c7d2",
-      "size": 28195617
-    },
-    {
       "path": "resourcepacks/FreshAnimations_v1.11.2_1.20.zip",
       "url": "https://edge.forgecdn.net/files/9394/23/FreshAnimations_v1.11.2_1.20.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
       "size": 742790
     },
     {
-      "path": "resourcepacks/Kovolska-Gritty-32x-1.20.1.zip",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/Kovolska-Gritty-32x-1.20.1.zip?v=0a85a31222",
-      "sha1": "0a85a312228730d65a179328eaab576e0db837b7",
-      "size": 3574137
+      "path": "resourcepacks/Kovolska-Doomsday-Realistic.zip",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/Kovolska-Doomsday-Realistic.zip?v=8cb143f658",
+      "sha1": "8cb143f658f97667b6c3481b10b37a33727c9279",
+      "size": 18151290
+    },
+    {
+      "path": "resourcepacks/Kovolska-Tarkov.zip",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/resourcepacks/Kovolska-Tarkov.zip?v=bd2c8a54ab",
+      "sha1": "bd2c8a54ab0023228fd0053574be93f1a1b08bb7",
+      "size": 9712229
     },
     {
       "path": "resourcepacks/TZP_1.20.1_2.7.zip",
@@ -428,8 +428,8 @@
     },
     {
       "path": "config/oculus.properties",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=13ad1f7e15",
-      "sha1": "13ad1f7e1575ea9fa62526d32aecc9dfbad64aaa",
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/config/oculus.properties?v=6fd1e56585",
+      "sha1": "6fd1e56585959fcf952552d5da3a242dfc83085f",
       "size": 297
     },
     {
@@ -782,9 +782,9 @@
     },
     {
       "path": "options.txt",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt?v=4c4d9cd69b",
-      "sha1": "4c4d9cd69be8023ff0b7696b66007aa7c438c848",
-      "size": 5940,
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/options.txt?v=2382599d1f",
+      "sha1": "2382599d1f379cda0404a91dcfc535dbe69f65da",
+      "size": 5906,
       "overwrite": false
     },
     {

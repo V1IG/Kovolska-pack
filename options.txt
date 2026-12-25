@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"false"
-resourcePacks:["vanilla","tacz_resources","mod_resources","black_icons","file/FreshAnimations_v1.11.2_1.20.zip","file/TZP_1.20.1_2.7.zip","file/TaCZ_GunPacks_HD.zip","file/Kovolska-Gritty-32x-1.20.1.zip","file/Doomsday_Decoration_HD.zip"]
+resourcePacks:["vanilla","tacz_resources","mod_resources","black_icons","file/FreshAnimations_v1.11.2_1.20.zip","file/TZP_1.20.1_2.7.zip","file/Kovolska-Doomsday-Realistic.zip","file/Kovolska-Tarkov.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
