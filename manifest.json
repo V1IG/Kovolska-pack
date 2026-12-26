@@ -164,9 +164,9 @@
     },
     {
       "path": "mods/radzone-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=3c66606006",
-      "sha1": "3c66606006de07b8ac998a34547588ff32301991",
-      "size": 90230217
+      "url": "https://raw.githubusercontent.com/V1IG/kovolska-pack/main/mods/radzone-1.0.0.jar?v=888d7ca480",
+      "sha1": "888d7ca4805d943b1866f863290e8aba992f31d8",
+      "size": 90236135
     },
     {
       "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
